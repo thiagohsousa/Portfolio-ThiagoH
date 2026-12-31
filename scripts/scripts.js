@@ -17,8 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Cargo/profissão exibida no site.
 
     let minhaBio =
-        "Estudante de Ciências da Computação e formado no curso tecnico de Deseenvolvimento de Sistemas, com foco em Backend e Cloud"
-    // Texto da biografia/apresentação.
+        "Sou estudante de tecnologia, Concluí o curso de Desenvolvimento de Sistemas pela Proz e estou me preparando para iniciar minha graduação em Ciência da Computação, Atualmente, estudo e desenvolvo projetos utilizando Python, MySQL, HTML, CSS e Git, Estou sempre explorando novas tecnologias, aprimorando minhas habilidades e construindo minha jornada no mundo da programação."
 
  
 
