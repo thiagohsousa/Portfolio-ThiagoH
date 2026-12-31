@@ -1,90 +1,48 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#17110d">
+    <meta name="description" content="Portfólio de Thiago Henrique, estudante e desenvolvedor Backend.">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <title>Thiago Henrique | Backend Developer</title>
 
-    <title>
-        Thiago Henrique | Backend Developer
-    </title>
-
-    <link
-        rel="stylesheet"
-        href="styles/style.css"
-    >
-
- 
-
-    <!-- DEVICON -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/Emblema Equestre em Pergaminho Vintage.png">
+  
+    <link rel="stylesheet" href="styles/style.css">
 
     <link
         rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
     >
-
 </head>
 
 <body>
 
-    <!-- HEADER -->
-
     <header>
-
         <nav class="navbar">
 
-            <h2 class="logo">
-                Thiago Henrique
-            </h2>
+            <h2 class="logo">Thiago Henrique</h2>
 
             <ul class="menu">
-
-                <li>
-                    <a href="#sobre">Sobre</a>
-                </li>
-
-                <li>
-                    <a href="#formacao">Formação</a>
-                </li>
-
-                <li>
-                    <a href="#skills">Skills</a>
-                </li>
-
-                <li>
-                    <a href="#certificacoes">Certificações</a>
-                </li>
-
-                <li>
-                    <a href="#projetos-section">Projetos</a>
-                </li>
-
-                <li>
-                    <a href="#github">GitHub</a>
-                </li>
-
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certificacoes">Certificações</a></li>
+                <li><a href="#projetos-section">Projetos</a></li>
+                <li><a href="#github">GitHub</a></li>
             </ul>
 
-            <button id="modoEscuroClaro">
-
+            <button id="modoEscuroClaro" type="button" aria-label="Alternar tema">
                 Light
-
             </button>
 
         </nav>
-
     </header>
 
-    <!-- MAIN -->
-
     <main>
-
-        <!-- HERO -->
 
         <section id="hero">
 
@@ -94,7 +52,7 @@
 
                     <img
                         src="https://github.com/thiagohsousa.png"
-                        alt="Thiago Henrique"
+                        alt="Foto de perfil de Thiago Henrique"
                     >
 
                     <h1 id="meuNome"></h1>
@@ -110,23 +68,25 @@
                     <a
                         href="https://github.com/thiagohsousa"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn btn-outline"
-                    > 
                     >
-                        LinkedIn
+                        GitHub
                     </a>
 
                     <a
-                        href="https://www.instagram.com/thiagohsousa_"
+                        href="https://www.instagram.com/thiagohsousa_/"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn btn-outline"
                     >
                         Instagram
                     </a>
 
                     <a
-                        href="https://mail.google.com/mail/?view=cm&fs=1&to=thiagohs.dev@gmail.com"
+                        href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thiagohs.dev@gmail.com"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="btn btn-outline"
                     >
                         Gmail
@@ -138,38 +98,35 @@
 
         </section>
 
-    
-        
-        <!-- FORMAÇÃO -->
+        <section id="sobre">
+
+            <h2>Sobre</h2>
+
+            <div class="sobre-card">
+                Sou estudante de tecnologia e concluí o curso de Desenvolvimento de Sistemas pela Proz. Tenho interesse em desenvolvimento Backend e venho construindo projetos com Python, APIs, bancos de dados e tecnologias para a web.
+            </div>
+
+        </section>
 
         <section id="formacao">
 
-            <h2>
-                Formação Acadêmica
-            </h2>
+            <h2>Formação Acadêmica</h2>
 
             <div class="formacao-card">
 
                 <img
                     src="images/unnamed.jpg"
-                    alt="Lauro Epifânio"
+                    alt="Escola Lauro Epifânio"
                 >
 
                 <div class="formacao-info">
 
-                    <h3>
-                        Ensino Médio
-                    </h3>
+                    <h3>Ensino Médio</h3>
 
-                    <p>
-                        Escola Lauro Epifânio • 2024 - 2026
-                    </p>
+                    <p>Escola Lauro Epifânio • 2024 - 2026</p>
 
                     <span>
-                        Formação do ensino médio em andamento,
-                        conciliando estudos acadêmicos com
-                        desenvolvimento de projetos na área
-                        de tecnologia e programação.
+                        Formação do ensino médio em andamento, conciliando estudos acadêmicos com desenvolvimento de projetos na área de tecnologia e programação.
                     </span>
 
                 </div>
@@ -180,41 +137,33 @@
 
                 <img
                     src="https://estaticos.animaeducacao.com.br/medias/20250804215715/noticia-geral-divinopolis.webp"
-                    alt="UNA"
+                    alt="UNA Divinópolis"
                 >
 
                 <div class="formacao-info">
 
-                    <h3>
-                        Bacharelado em Ciências da Computação
-                    </h3>
+                    <h3>Bacharelado em Ciência da Computação</h3>
 
-                    <p>
-                            UNA DIVINOPOLIS • 2027 - 2031
-                    </p>
+                    <p>UNA Divinópolis • 2027 - 2031</p>
 
                     <span>
-                       Graduação em Ciência da Computação,
-                       com foco no aprofundamento de conhecimentos em programação,
-                       desenvolvimento de software e fundamentos da computação. 
+                        Graduação em Ciência da Computação, com foco no aprofundamento de conhecimentos em programação, desenvolvimento de software e fundamentos da computação.
                     </span>
 
                 </div>
-                
+
+            </div>
+
+            <div class="formacao-card formacao-sem-imagem">
+
                 <div class="formacao-info">
 
-                    <h3>
-                        Técnico em Desenvolvimento de Sistemas
-                    </h3>
+                    <h3>Técnico em Desenvolvimento de Sistemas</h3>
 
-                    <p>
-                        PROZ EDUCAÇÃO • 2025 - 2026
-                    </p>
+                    <p>PROZ Educação • 2025 - 2026</p>
 
                     <span>
-                        Formação voltada para desenvolvimento
-                        Front-End, Back-End, Mobile
-                        e Segurança.
+                        Formação voltada para desenvolvimento Front-End, Back-End, Mobile e Segurança.
                     </span>
 
                 </div>
@@ -222,111 +171,68 @@
             </div>
 
         </section>
-
-        <!-- SKILLS -->
 
         <section id="skills">
 
-            <h2>
-                Tecnologias & Skills
-            </h2>
+            <h2>Tecnologias &amp; Skills</h2>
 
-            <div
-                id="habilidades"
-                class="skills-grid"
-            ></div>
+            <div id="habilidades" class="skills-grid"></div>
 
         </section>
-
-        <!-- CERTIFICAÇÕES -->
 
         <section id="certificacoes">
 
-            <h2>
-                Certificações
-            </h2>
+            <h2>Certificações</h2>
 
-            <div
-                id="certificacoes-grid"
-                class="cert-grid"
-            ></div>
+            <div id="certificacoes-grid" class="cert-grid"></div>
 
             <div class="area-botao">
 
-                <button id="btnVerCertificados">
-
+                <button id="btnVerCertificados" type="button">
                     Ver Mais Certificações
-
                 </button>
 
             </div>
 
         </section>
-
-        <!-- PROJETOS -->
 
         <section id="projetos-section">
 
-            <h2>
-                Projetos
-            </h2>
+            <h2>Projetos</h2>
 
-            <div
-                id="projetos"
-                class="projetos-grid"
-            ></div>
+            <div id="projetos" class="projetos-grid"></div>
 
             <div class="area-botao">
 
-                <button id="btnVerMais">
-
+                <button id="btnVerMais" type="button">
                     Ver Mais Projetos
-
                 </button>
 
             </div>
 
         </section>
 
-       
-        <!-- GITHUB -->
-
         <section id="github">
 
-            <h2>
-                GitHub Profile
-            </h2>
+            <h2>GitHub Profile</h2>
 
             <div id="github-card">
-
-                <p>
-                    Carregando informações...
-                </p>
-
+                <p>Carregando informações...</p>
             </div>
 
         </section>
 
-
-
     </main>
-
-    <!-- FOOTER -->
 
     <footer>
 
         <p>
-
-            © 2026 Thiago Henrique
-            • Backend Developer
-
+            © 2026 Thiago Henrique • Backend Developer
         </p>
 
     </footer>
 
-    <script src="scripts/scripts.js"></script>
-
-   
+    <script src="scripts/scripts.js" defer></script>
 
 </body>
 

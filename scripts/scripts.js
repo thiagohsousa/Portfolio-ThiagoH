@@ -1,94 +1,64 @@
-'use strict'; 
-// Ativa o modo estrito do JavaScript.
-// Ajuda a evitar erros e más práticas no código.
+'use strict';
 
 document.addEventListener("DOMContentLoaded", function () {
-// Espera o HTML carregar completamente antes de executar o JS.
 
     /* ========================================
        DADOS PRINCIPAIS
     ======================================== */
 
     const NOME = "Thiago Henrique";
-    // Nome que será exibido no portfólio.
 
-    let tituloProfissional =
-        "Backend Developer";
-    // Cargo/profissão exibida no site.
+    const tituloProfissional = "Backend Developer";
 
-    let minhaBio =
-        "Sou estudante de tecnologia, Concluí o curso de Desenvolvimento de Sistemas pela Proz e estou me preparando para iniciar minha graduação em Ciência da Computação, Atualmente, estudo e desenvolvo projetos utilizando Python, MySQL, HTML, CSS e Git, Estou sempre explorando novas tecnologias, aprimorando minhas habilidades e construindo minha jornada no mundo da programação."
+    const minhaBio =
+        "Sou estudante de tecnologia, concluí o curso de Desenvolvimento de Sistemas pela Proz e estou me preparando para iniciar minha graduação em Ciência da Computação. Atualmente, estudo e desenvolvo projetos utilizando Python, MySQL, HTML, CSS e Git. Estou sempre explorando novas tecnologias, aprimorando minhas habilidades e construindo minha jornada no mundo da programação.";
 
- 
 
     /* ========================================
        DARK / LIGHT MODE
     ======================================== */
 
-    const botaoTema =
-        document.getElementById(
-            "modoEscuroClaro"
-        );
-    // Seleciona o botão responsável pela troca de tema.
+    const botaoTema = document.getElementById("modoEscuroClaro");
 
-    botaoTema.addEventListener(
-        "click",
-        () => {
-        // Evento executado ao clicar no botão.
+    function atualizarTema() {
 
-            document.body.classList.toggle(
-                "light-mode"
-            );
-            // Adiciona ou remove a classe "light-mode".
+        const modoClaro = document.body.classList.contains("light-mode");
 
-            if (
-                document.body.classList.contains(
-                    "light-mode"
-                )
-            ) {
-            // Verifica se o body possui a classe "light-mode".
+        botaoTema.innerText = modoClaro ? "Dark" : "Light";
 
-                botaoTema.innerHTML = "Light";
-                // Muda o texto do botão para "Light".
+    }
 
-            } else {
+    botaoTema.addEventListener("click", function () {
 
-                botaoTema.innerHTML = "Dark";
-                // Muda o texto do botão para "Dark".
-            }
-        }
-    );
+        document.body.classList.toggle("light-mode");
+
+        atualizarTema();
+
+    });
+
+    atualizarTema();
+
 
     /* ========================================
        EXIBIR INFORMAÇÕES
     ======================================== */
 
     function exibirInformacoes() {
-    // Função responsável por mostrar informações pessoais na página.
 
-        document.getElementById(
-            "meuNome"
-        ).innerText = NOME;
-        // Insere o nome no elemento HTML.
+        document.getElementById("meuNome").innerText = NOME;
 
-        document.getElementById(
-            "tituloProfissional"
-        ).innerText = tituloProfissional;
-        // Insere o título profissional.
+        document.getElementById("tituloProfissional").innerText = tituloProfissional;
 
-        document.getElementById(
-            "minhaBio"
-        ).innerText = minhaBio;
-        // Insere a biografia.
+        document.getElementById("minhaBio").innerText = minhaBio;
 
     }
+
 
     /* ========================================
        HABILIDADES
     ======================================== */
 
     const habilidades = [
-    // Array contendo as habilidades e seus ícones.
 
         {
             nome: "Python",
@@ -126,19 +96,18 @@ document.addEventListener("DOMContentLoaded", function () {
         },
 
         {
-            nome: "SQL",
+            nome: "MySQL",
             icone: "devicon-mysql-plain"
         }
+
     ];
 
+
     function listarHabilidades() {
-    // Cria dinamicamente os cards das habilidades.
 
         let resultado = "";
-        // Variável que armazenará o HTML.
 
         for (let habilidade of habilidades) {
-        // Percorre todas as habilidades do array.
 
             resultado += `
 
@@ -151,166 +120,158 @@ document.addEventListener("DOMContentLoaded", function () {
                     </h3>
 
                 </div>
+
             `;
-            // Adiciona um card de habilidade ao HTML.
+
         }
 
         return resultado;
-        // Retorna todo o HTML criado.
+
     }
+
 
     function exibirHabilidades() {
-    // Exibe as habilidades na tela.
 
-        document.getElementById(
-            "habilidades"
-        ).innerHTML = listarHabilidades();
-        // Insere os cards dentro do elemento HTML.
+        document.getElementById("habilidades").innerHTML =
+            listarHabilidades();
+
     }
+
 
     /* ========================================
        CERTIFICAÇÕES
     ======================================== */
 
-  const certificacoes = [
-  // Array contendo as certificações.
+    const certificacoes = [
 
-    {
-        titulo:"Introdução à Programação Orientada a Objetos (POO)",
+        {
+            titulo: "Introdução à Programação Orientada a Objetos (POO)",
 
-        instituicao:"Fundação Bradesco",
+            instituicao: "Fundação Bradesco",
 
-        descricao:
-        "Conceitos fundamentais de orientação a objetos, incluindo classes, objetos, encapsulamento e herança.",
+            descricao:
+                "Conceitos fundamentais de orientação a objetos, incluindo classes, objetos, encapsulamento e herança.",
 
-        imagem:
-        "https://tse3.mm.bing.net/th/id/OIP.CivRTg3HTixxeagr8YE8DwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+            imagem:
+                "https://tse3.mm.bing.net/th/id/OIP.CivRTg3HTixxeagr8YE8DwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
 
-        link:
-        "https://drive.google.com/file/d/1yUCqwlWXrBxG-DlwyrSQwH4lG-MWBhWQ/view?usp=sharing"
-    },
+            link:
+                "https://drive.google.com/file/d/1yUCqwlWXrBxG-DlwyrSQwH4lG-MWBhWQ/view?usp=sharing"
+        },
 
-    {
-        titulo:"Linguagem de Programação Python - Básico",
+        {
+            titulo: "Linguagem de Programação Python - Básico",
 
-        instituicao:"Fundação Bradesco",
+            instituicao: "Fundação Bradesco",
 
-        descricao:
-        "Fundamentos da linguagem Python, lógica de programação, estruturas condicionais e repetição.",
+            descricao:
+                "Fundamentos da linguagem Python, lógica de programação, estruturas condicionais e repetição.",
 
-        imagem:
-        "https://tse3.mm.bing.net/th/id/OIP.CivRTg3HTixxeagr8YE8DwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+            imagem:
+                "https://tse3.mm.bing.net/th/id/OIP.CivRTg3HTixxeagr8YE8DwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
 
-        link:
-        "https://drive.google.com/file/d/1fQJxcQWABZ8WdpM37zL-2HWl776CHnsF/view?usp=sharing"
-    },
+            link:
+                "https://drive.google.com/file/d/1fQJxcQWABZ8WdpM37zL-2HWl776CHnsF/view?usp=sharing"
+        },
 
-    {
-        titulo:"Desenvolvimento Orientado a Objetos Utilizando Python",
+        {
+            titulo: "Desenvolvimento Orientado a Objetos Utilizando Python",
 
-        instituicao:"Fundação Bradesco",
+            instituicao: "Fundação Bradesco",
 
-        descricao:
-        "Aplicação prática de orientação a objetos utilizando Python e modularização de código.",
+            descricao:
+                "Aplicação prática de orientação a objetos utilizando Python e modularização de código.",
 
-        imagem:
-        "https://tse3.mm.bing.net/th/id/OIP.CivRTg3HTixxeagr8YE8DwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+            imagem:
+                "https://tse3.mm.bing.net/th/id/OIP.CivRTg3HTixxeagr8YE8DwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
 
-        link:
-        "https://drive.google.com/file/d/1oFneiGsEhUvXkmzQ38Qi1R_p78oC4hNA/view"
-    }
-    
+            link:
+                "https://drive.google.com/file/d/1oFneiGsEhUvXkmzQ38Qi1R_p78oC4hNA/view"
+        }
 
-];
+    ];
+
+
     let mostrandoTodosCertificados = false;
-    // Controla se todos os certificados serão exibidos.
 
-  function listarCertificacoes(){
-  // Gera os cards das certificações.
 
-    let resultado = "";
+    function listarCertificacoes() {
 
-    let lista =
-        mostrandoTodosCertificados
-        ? certificacoes
-        : certificacoes.slice(0,2);
-    // Se true mostra todos.
-    // Se false mostra apenas os 2 primeiros.
+        let resultado = "";
 
-    for(let cert of lista){
-    // Percorre a lista de certificados.
+        const lista = mostrandoTodosCertificados
+            ? certificacoes
+            : certificacoes.slice(0, 2);
 
-        resultado += `
+        for (let cert of lista) {
 
-            <a
-                href="${cert.link}"
-                target="_blank"
-                class="cert-card"
-            >
+            resultado += `
 
-                <img
-                    src="${cert.imagem}"
-                    alt="${cert.instituicao}"
-                    class="cert-logo"
+                <a
+                    href="${cert.link}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="cert-card"
                 >
 
-                <h3>
-                    ${cert.titulo}
-                </h3>
+                    <img
+                        src="${cert.imagem}"
+                        alt="${cert.instituicao}"
+                        class="cert-logo"
+                    >
 
-                <p>
-                    ${cert.instituicao}
-                </p>
+                    <h3>
+                        ${cert.titulo}
+                    </h3>
 
-                <span>
-                    ${cert.descricao}
-                </span>
+                    <p>
+                        ${cert.instituicao}
+                    </p>
 
-            </a>
-        `;
-        // Cria o HTML do certificado.
+                    <span>
+                        ${cert.descricao}
+                    </span>
+
+                </a>
+
+            `;
+
+        }
+
+        return resultado;
+
     }
 
-    return resultado;
-    // Retorna o HTML final.
-}
 
     function exibirCertificacoes() {
-    // Exibe as certificações na tela.
 
-        document.getElementById(
-            "certificacoes-grid"
-        ).innerHTML = listarCertificacoes();
+        document.getElementById("certificacoes-grid").innerHTML =
+            listarCertificacoes();
+
     }
 
-    document.getElementById(
-        "btnVerCertificados"
-    ).addEventListener(
+
+    document.getElementById("btnVerCertificados").addEventListener(
         "click",
         function () {
-        // Evento do botão "Ver Mais".
 
-            mostrandoTodosCertificados =
-                !mostrandoTodosCertificados;
-            // Alterna entre true e false.
+            mostrandoTodosCertificados = !mostrandoTodosCertificados;
 
             exibirCertificacoes();
-            // Atualiza os certificados exibidos.
 
-            this.innerText =
-                mostrandoTodosCertificados
-                    ? "Ver Menos"
-                    : "Ver Mais Certificações";
-            // Altera o texto do botão.
+            this.innerText = mostrandoTodosCertificados
+                ? "Ver Menos"
+                : "Ver Mais Certificações";
+
         }
     );
+
 
     /* ========================================
        PROJETOS
     ======================================== */
 
     const projetos = [
-    // Array contendo os projetos do portfólio.
 
         {
             nome: "YouResum-IA",
@@ -364,7 +325,7 @@ document.addEventListener("DOMContentLoaded", function () {
             nome: "Sistema de Estacionamento",
 
             descricao:
-                "Controle completo para redes de estacionamento",
+                "Controle completo para redes de estacionamento.",
 
             tecnologias:
                 ["Python", "Tkinter", "SQLite", "Fpdf"],
@@ -383,7 +344,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Sistema de gerenciamento de tarefas do dia a dia.",
 
             tecnologias:
-                ["HTML", "Python", "SQLite", "FastApi", "SQLAlchemy"],
+                ["HTML", "Python", "SQLite", "FastAPI", "SQLAlchemy"],
 
             imagem:
                 "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b",
@@ -391,35 +352,36 @@ document.addEventListener("DOMContentLoaded", function () {
             repo:
                 "https://github.com/thiagohsousa/task-manager"
         }
+
     ];
 
+
     let quantidadeProjetos = 2;
-    // Quantidade inicial de projetos exibidos.
+
 
     function listarProjetos() {
-    // Gera os cards dos projetos.
 
         let resultado = "";
 
         for (let i = 0; i < quantidadeProjetos; i++) {
-        // Percorre os projetos até o limite definido.
 
             const projeto = projetos[i];
 
             if (!projeto) continue;
-            // Evita erro caso o projeto não exista.
 
             resultado += `
 
-                <a 
+                <a
                     class="projeto-card"
                     href="${projeto.repo}"
                     target="_blank"
+                    rel="noopener noreferrer"
                 >
 
-                    <img 
-                        src="${projeto.imagem}" 
+                    <img
+                        src="${projeto.imagem}"
                         alt="${projeto.nome}"
+                        loading="lazy"
                     >
 
                     <div class="projeto-info">
@@ -441,100 +403,76 @@ document.addEventListener("DOMContentLoaded", function () {
                     </div>
 
                 </a>
+
             `;
-            // Cria o HTML do projeto.
+
         }
 
         return resultado;
+
     }
+
 
     function exibirProjetos() {
-    // Exibe os projetos na tela.
 
-        document.getElementById(
-            "projetos"
-        ).innerHTML = listarProjetos();
+        document.getElementById("projetos").innerHTML =
+            listarProjetos();
+
     }
 
-    document.getElementById(
-    "btnVerMais"
-).addEventListener(
-    "click",
-    function(){
 
-        if(
-            quantidadeProjetos >= projetos.length
-        ){
-        // Se todos os projetos já estiverem aparecendo.
+    document.getElementById("btnVerMais").addEventListener(
+        "click",
+        function () {
 
-            quantidadeProjetos = 4;
-            // Volta para mostrar apenas 2.
+            if (quantidadeProjetos >= projetos.length) {
 
-            this.innerText =
-            "Ver Mais Projetos";
+                quantidadeProjetos = 2;
 
-        }else{
+                this.innerText = "Ver Mais Projetos";
 
-            quantidadeProjetos += 4;
-            // Mostra mais 4 projetos.
+            } else {
 
-            if(
-                quantidadeProjetos >= projetos.length
-            ){
+                quantidadeProjetos = projetos.length;
 
-                quantidadeProjetos =
-                projetos.length;
-                // Limita ao máximo de projetos.
-
-                this.innerText =
-                "Ver Menos";
-                // Altera o texto do botão.
+                this.innerText = "Ver Menos";
 
             }
+
+            exibirProjetos();
+
         }
+    );
 
-        exibirProjetos();
-        // Atualiza os projetos exibidos.
-    }
-);
-
-   
-    /* ========================================
-       FORMULÁRIO
-    ======================================== */
-
-    const formulario =
-        document.getElementById(
-            "formulario"
-        );
-    // Seleciona o formulário de contato.
 
     /* ========================================
        GITHUB API
     ======================================== */
 
     async function buscarGithub() {
-    // Função assíncrona para buscar dados do GitHub.
+
+        const githubCard = document.getElementById("github-card");
 
         try {
 
-            const resposta =
-                await fetch(
-                    "https://api.github.com/users/thiagohsousa"
-                );
-            // Faz requisição para API do GitHub.
+            const resposta = await fetch(
+                "https://api.github.com/users/thiagohsousa"
+            );
 
-            const dados =
-                await resposta.json();
-            // Converte resposta em JSON.
+            if (!resposta.ok) {
 
-            document.getElementById(
-                "github-card"
-            ).innerHTML = `
+                throw new Error("Não foi possível acessar o GitHub.");
+
+            }
+
+            const dados = await resposta.json();
+
+            githubCard.innerHTML = `
 
                 <img
                     src="${dados.avatar_url}"
-                    alt="GitHub"
+                    alt="Foto de perfil do GitHub"
+                    loading="lazy"
                 >
 
                 <h3>
@@ -558,52 +496,59 @@ document.addEventListener("DOMContentLoaded", function () {
                 <a
                     href="${dados.html_url}"
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="btn"
                 >
                     Ver perfil
                 </a>
+
             `;
-            // Exibe os dados do GitHub no card.
 
         } catch (erro) {
-        // Captura possíveis erros da API.
 
-            document.getElementById(
-                "github-card"
-            ).innerHTML = `
+            githubCard.innerHTML = `
+
                 <p>
-                    Erro ao carregar GitHub
+                    Não foi possível carregar as informações do GitHub.
                 </p>
+
+                <a
+                    href="https://github.com/thiagohsousa"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn"
+                >
+                    Acessar GitHub
+                </a>
+
             `;
-            // Mostra mensagem de erro.
+
+            console.error(erro);
+
         }
+
     }
 
-    
 
     /* ========================================
        INICIAR
     ======================================== */
 
     function iniciar() {
-    // Função principal do sistema.
 
         exibirInformacoes();
-        // Exibe informações pessoais.
 
         exibirHabilidades();
-        // Exibe habilidades.
 
         exibirCertificacoes();
-        // Exibe certificações.
 
         exibirProjetos();
-        // Exibe projetos.
 
         buscarGithub();
-        // Busca informações do GitHub.
+
     }
 
+
     iniciar();
-    // Inicia todas as funções do sistema.
+
 });

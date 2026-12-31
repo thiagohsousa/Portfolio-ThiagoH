@@ -1,4 +1,4 @@
-    @import url('https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&family=Roboto+Condensed:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&family=Roboto+Condensed:wght@300;400;500;600;700&display=swap');
 
 * {
     margin: 0;
@@ -754,6 +754,45 @@ footer {
     .formacao-card,
     .cert-card,
     #github-card {
+        padding: 21px;
+    }
+}
+
+/* AJUSTES DE INTEGRAÇÃO COM O HTML */
+
+#sobre,
+#formacao,
+#skills,
+#certificacoes,
+#projetos-section,
+#github {
+    scroll-margin-top: 105px;
+}
+
+.formacao-sem-imagem {
+    padding-left: 140px;
+}
+
+#github-card .btn {
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .formacao-sem-imagem {
+        padding-left: 25px;
+    }
+
+    .navbar {
+        width: 100%;
+    }
+
+    .menu {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .formacao-sem-imagem {
         padding: 21px;
     }
 }
