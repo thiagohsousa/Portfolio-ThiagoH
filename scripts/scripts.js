@@ -17,22 +17,10 @@ document.addEventListener("DOMContentLoaded", function () {
     // Cargo/profissão exibida no site.
 
     let minhaBio =
-        "Sou estudante de Desenvolvimento de Sistemas com foco em desenvolvimento back-end, criando aplicações modernas, APIs REST e soluções voltadas para organização e processamento de dados. Tenho experiência prática com Python, JavaScript, FastAPI, SQL e integração com bancos de dados, sempre buscando escrever códigos limpos, organizados e escaláveis.";
+        "Estudante de Ciências da Computação e formado no curso tecnico de Deseenvolvimento de Sistemas, com foco em Backend e Cloud"
     // Texto da biografia/apresentação.
 
-    let anoIngresso = 2025;
-    // Ano em que começou os estudos.
-
-    let anoFormatura = 2026;
-    // Ano previsto de formatura.
-
-    let anoAtual =
-        new Date().getFullYear();
-    // Obtém automaticamente o ano atual do sistema.
-
-    let anosEstudo =
-        anoAtual - anoIngresso;
-    // Calcula quantos anos de estudo já se passaram.
+ 
 
     /* ========================================
        DARK / LIGHT MODE
@@ -94,25 +82,6 @@ document.addEventListener("DOMContentLoaded", function () {
         ).innerText = minhaBio;
         // Insere a biografia.
 
-        document.getElementById(
-            "anoIngresso"
-        ).innerHTML = `
-            <p>
-                📚 Estudando desenvolvimento há
-                ${anosEstudo} ano(s)
-            </p>
-        `;
-        // Mostra quantos anos de estudo já possui.
-
-        document.getElementById(
-            "tempoRestante"
-        ).innerHTML = `
-            <p>
-                🎓 Formatura prevista:
-                ${anoFormatura}
-            </p>
-        `;
-        // Mostra a previsão de formatura.
     }
 
     /* ========================================
