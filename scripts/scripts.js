@@ -219,6 +219,7 @@ document.addEventListener("DOMContentLoaded", function () {
         link:
         "https://drive.google.com/file/d/1oFneiGsEhUvXkmzQ38Qi1R_p78oC4hNA/view"
     }
+    
 
 ];
     let mostrandoTodosCertificados = false;
